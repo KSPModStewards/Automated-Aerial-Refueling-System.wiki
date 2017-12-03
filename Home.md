@@ -11,6 +11,6 @@
 ![](https://img.shields.io/badge/MOD_Version-0.4.2-orange.svg?style=flat-square)
 ![](https://img.shields.io/badge/KSP_Version-1.3.1-blue.svg?style=flat-square)
 
-[How to create your own part!](https://github.com/Icecovery/Automated-Aerial-Refueling-System/wiki/Create-your-own-part?)
+[How to create your own part？](https://github.com/Icecovery/Automated-Aerial-Refueling-System/wiki/Create-your-own-Part!)
 
 **[Download](https://spacedock.info/mod/1167/Automated%20Aerial%20Refueling%20System)**
